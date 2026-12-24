@@ -1,6 +1,6 @@
 {
-  "versionCode": 133,
-  "versionName": "6.32",
+  "versionCode": 134,
+  "versionName": "6.33",
   "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/road-home-latest.apk",
-  "notes": "Map-only auto Light (day) / Dark (night) mode across ALL 29 themes — toggle anytime in Settings -> Display."
+  "notes": "Bigger clearer alert card, Top/Center/Bottom position setting, and distance bar now empties as you approach."
 }
