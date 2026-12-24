@@ -1,6 +1,6 @@
 {
-  "versionCode": 143,
-  "versionName": "6.42",
+  "versionCode": 144,
+  "versionName": "6.43",
   "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/road-home-latest.apk",
   "liteApkUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@main/road-home-lite.apk",
   "maps": {
@@ -9,5 +9,5 @@
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@main/maps/map_near.bin"
   },
-  "notes": "Enabled v1 + v2 signing for full compatibility with TS10/TS18 Android 10 installers."
+  "notes": "Smooth anti-aliased speed limit icon, map markers tucked cleanly behind floating cards, English theme names, and Sinai card spacing polish."
 }
