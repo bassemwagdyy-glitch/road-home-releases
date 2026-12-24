@@ -1,6 +1,6 @@
 {
-  "versionCode": 139,
-  "versionName": "6.38",
+  "versionCode": 140,
+  "versionName": "6.39",
   "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/road-home-latest.apk",
-  "notes": "Fixed flickering/empty white map (always keeps local streets, casings & names visible with speed hysteresis) + interactive mini music player with prev/play/next buttons."
+  "notes": "Snapped car arrow & map strictly to matched road centerline + cleaner road fill/casing order with blue route highlight on top."
 }
