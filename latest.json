@@ -1,6 +1,6 @@
 {
-  "versionCode": 138,
-  "versionName": "6.37",
+  "versionCode": 139,
+  "versionName": "6.38",
   "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/road-home-latest.apk",
-  "notes": "Smooth 30fps car arrow synced with map glide, instant map resume after Android Auto (no white reload), and faster road matching on every fix."
+  "notes": "Fixed flickering/empty white map (always keeps local streets, casings & names visible with speed hysteresis) + interactive mini music player with prev/play/next buttons."
 }
