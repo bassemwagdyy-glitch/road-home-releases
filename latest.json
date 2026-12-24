@@ -1,6 +1,6 @@
 {
-  "versionCode": 132,
-  "versionName": "6.31",
+  "versionCode": 133,
+  "versionName": "6.32",
   "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/road-home-latest.apk",
-  "notes": "Automatic Adhan with Refaat, Afasy & Abdulbasit voices + Islamic Noor spacing fix."
+  "notes": "Map-only auto Light (day) / Dark (night) mode across ALL 29 themes — toggle anytime in Settings -> Display."
 }
