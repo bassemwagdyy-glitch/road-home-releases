@@ -1,6 +1,6 @@
 {
-  "versionCode": 136,
-  "versionName": "6.35",
+  "versionCode": 137,
+  "versionName": "6.36",
   "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/road-home-latest.apk",
-  "notes": "Full-width emptying countdown bar with crisp shadowed distance digits."
+  "notes": "Silky smooth finger-drag panning (skips heavy labels while dragging) + car arrow stays pinned on your real street."
 }
