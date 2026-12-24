@@ -1,6 +1,6 @@
 {
-  "versionCode": 140,
-  "versionName": "6.39",
+  "versionCode": 141,
+  "versionName": "6.40",
   "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/road-home-latest.apk",
-  "notes": "Snapped car arrow & map strictly to matched road centerline + cleaner road fill/casing order with blue route highlight on top."
+  "notes": "Updates now install immediately without re-downloading + bigger, easier-to-tap music player buttons."
 }
