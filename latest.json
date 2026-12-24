@@ -1,6 +1,6 @@
 {
-  "versionCode": 137,
-  "versionName": "6.36",
+  "versionCode": 138,
+  "versionName": "6.37",
   "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/road-home-latest.apk",
-  "notes": "Silky smooth finger-drag panning (skips heavy labels while dragging) + car arrow stays pinned on your real street."
+  "notes": "Smooth 30fps car arrow synced with map glide, instant map resume after Android Auto (no white reload), and faster road matching on every fix."
 }
