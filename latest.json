@@ -1,6 +1,13 @@
 {
-  "versionCode": 141,
-  "versionName": "6.40",
+  "versionCode": 142,
+  "versionName": "6.41",
   "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/road-home-latest.apk",
-  "notes": "Updates now install immediately without re-downloading + bigger, easier-to-tap music player buttons."
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/road-home-lite.apk",
+  "maps": {
+    "farVersion": 1,
+    "nearVersion": 1,
+    "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
+    "nearUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_near.bin"
+  },
+  "notes": "Fast delta/lite updates (~2.5 MB instead of 28 MB), 64KB download buffer, and live MB progress display."
 }
