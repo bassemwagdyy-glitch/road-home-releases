@@ -1,13 +1,13 @@
 {
   "versionCode": 142,
   "versionName": "6.41",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/road-home-lite.apk",
+  "apkUrl": "https://rawcdn.githack.com/bassemwagdyy-glitch/road-home-releases/main/road-home-latest.apk",
+  "liteApkUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@main/road-home-lite.apk",
   "maps": {
     "farVersion": 1,
     "nearVersion": 1,
-    "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
-    "nearUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_near.bin"
+    "farUrl": "https://rawcdn.githack.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
+    "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@main/maps/map_near.bin"
   },
-  "notes": "Fast delta/lite updates (~2.5 MB instead of 28 MB), 64KB download buffer, and live MB progress display."
+  "notes": "Fast CDN mirrors (Cloudflare/jsDelivr) + delta/lite updates (~2.3 MB instead of 28 MB)."
 }
