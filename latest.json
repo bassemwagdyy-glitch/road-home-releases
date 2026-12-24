@@ -1,6 +1,6 @@
 {
-  "versionCode": 134,
-  "versionName": "6.33",
+  "versionCode": 135,
+  "versionName": "6.34",
   "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/road-home-latest.apk",
-  "notes": "Bigger clearer alert card, Top/Center/Bottom position setting, and distance bar now empties as you approach."
+  "notes": "Bigger alert card icons & fonts, street name fallback, and smoother 30fps map & car arrow gliding."
 }
