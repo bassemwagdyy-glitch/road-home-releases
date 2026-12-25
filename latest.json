@@ -4,10 +4,10 @@
   "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/road-home-latest.apk",
   "liteApkUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@5a0f8a6/road-home-lite.apk",
   "maps": {
-    "farVersion": 1,
-    "nearVersion": 1,
+    "farVersion": 2,
+    "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
-    "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@main/maps/map_near.bin"
+    "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Floating speed widget size control (75-160%), smooth anti-aliased speed icon, markers tucked under cards, and English theme names."
+  "notes": "Updated Egypt OpenStreetMap maps (2026-12-25): 1.43M roads, 23K street labels, 1,740 place names, 5,518 water & 7,225 parks."
 }
