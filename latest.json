@@ -1,13 +1,13 @@
 {
-  "versionCode": 148,
-  "versionName": "6.47",
+  "versionCode": 149,
+  "versionName": "6.48",
   "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/road-home-latest.apk",
-  "liteApkUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@b7d6a15/road-home-lite.apk",
+  "liteApkUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@bb473ef/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "New 7x3 teal-navy App Drawer, quick radar/bump report dialog synced to server, and Find My Car parking card."
+  "notes": "Fixed App Drawer to display the new 7x3 teal-navy gradient grid directly inside the launcher."
 }
