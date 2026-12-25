@@ -1,13 +1,13 @@
 {
-  "versionCode": 164,
-  "versionName": "6.63",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/36f36b3/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/36f36b3/road-home-lite.apk",
+  "versionCode": 165,
+  "versionName": "6.64",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/760562c/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/760562c/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Silky 60fps VSync map/arrow gliding with delta-time exponential damping, tighter GPS dead-reckoning, and zero per-frame allocations."
+  "notes": "3D tilted driving map view with soft horizon fog, auto-flatten while panning, and Settings -> Map toggle."
 }
