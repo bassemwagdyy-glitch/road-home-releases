@@ -1,13 +1,13 @@
 {
-  "versionCode": 162,
-  "versionName": "6.61",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/e7a211d/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/e7a211d/road-home-lite.apk",
+  "versionCode": 163,
+  "versionName": "6.62",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/d5c8f9e/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/d5c8f9e/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Fixed Quick Actions expanded menu to display as a clean single-line horizontal pill strip."
+  "notes": "All 8 new features: Ambient HUD, bump count ahead, traffic wait timer & daily total, Eco smooth-drive score, parked car P pin on map, AutoTheme scheduler, optional TurboSound, and offline Nearby Places."
 }
