@@ -1,13 +1,13 @@
 {
-  "versionCode": 168,
-  "versionName": "6.67",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/f45750f/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/f45750f/road-home-lite.apk",
+  "versionCode": 169,
+  "versionName": "6.68",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/47fc430/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/47fc430/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Boosted TurboSound engine & turbo sound profiles (~6x louder, stronger whistle & blow-off)."
+  "notes": "Auto-open Ambient HUD after 10 seconds at 100+ km/h (with 60s dismiss cooldown and Settings -> Map toggle)."
 }
