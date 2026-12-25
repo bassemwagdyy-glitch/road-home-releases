@@ -1,13 +1,13 @@
 {
-  "versionCode": 149,
-  "versionName": "6.48",
+  "versionCode": 150,
+  "versionName": "6.49",
   "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/road-home-latest.apk",
-  "liteApkUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@bb473ef/road-home-lite.apk",
+  "liteApkUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@db53089/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Fixed App Drawer to display the new 7x3 teal-navy gradient grid directly inside the launcher."
+  "notes": "Explicit online map update button with version label, confirmation dialog, and live MB progress bar."
 }
