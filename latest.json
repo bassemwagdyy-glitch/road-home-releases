@@ -1,13 +1,13 @@
 {
-  "versionCode": 163,
-  "versionName": "6.62",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/d5c8f9e/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/d5c8f9e/road-home-lite.apk",
+  "versionCode": 164,
+  "versionName": "6.63",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/36f36b3/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/36f36b3/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "All 8 new features: Ambient HUD, bump count ahead, traffic wait timer & daily total, Eco smooth-drive score, parked car P pin on map, AutoTheme scheduler, optional TurboSound, and offline Nearby Places."
+  "notes": "Silky 60fps VSync map/arrow gliding with delta-time exponential damping, tighter GPS dead-reckoning, and zero per-frame allocations."
 }
