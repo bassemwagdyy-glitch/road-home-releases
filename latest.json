@@ -1,13 +1,13 @@
 {
-  "versionCode": 147,
-  "versionName": "6.46",
+  "versionCode": 148,
+  "versionName": "6.47",
   "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/road-home-latest.apk",
-  "liteApkUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@279397f/road-home-lite.apk",
+  "liteApkUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@b7d6a15/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Live speed limit badge inside road name pill, street name size setting (85-150%), and one-tap settings backup & restore."
+  "notes": "New 7x3 teal-navy App Drawer, quick radar/bump report dialog synced to server, and Find My Car parking card."
 }
