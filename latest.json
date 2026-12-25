@@ -1,13 +1,13 @@
 {
-  "versionCode": 167,
-  "versionName": "6.66",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/f5ae575/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/f5ae575/road-home-lite.apk",
+  "versionCode": 168,
+  "versionName": "6.67",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/f45750f/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/f45750f/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Smart automatic zoom by both driving speed and road class (very close on inner streets, wide on highways)."
+  "notes": "Boosted TurboSound engine & turbo sound profiles (~6x louder, stronger whistle & blow-off)."
 }
