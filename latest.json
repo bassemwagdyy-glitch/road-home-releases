@@ -1,13 +1,13 @@
 {
-  "versionCode": 165,
-  "versionName": "6.64",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/760562c/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/760562c/road-home-lite.apk",
+  "versionCode": 166,
+  "versionName": "6.65",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/2ec5158/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/2ec5158/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "3D tilted driving map view with soft horizon fog, auto-flatten while panning, and Settings -> Map toggle."
+  "notes": "Full-bleed Google Maps 3D tilt (fixed empty top strip), speed-reactive tilt + zoom, cached tile collection for smooth motion, 5 Turbo sound profiles, and lifted Wait pill."
 }
