@@ -1,13 +1,13 @@
 {
-  "versionCode": 173,
-  "versionName": "6.72",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/28f41f0/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/28f41f0/road-home-lite.apk",
+  "versionCode": 174,
+  "versionName": "6.73",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/9a643c6/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/9a643c6/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "7 launcher upgrades: Smart top status bar, Welcome screen on start, Recent 4 apps strip, Split Screen shortcut, Touch Lock (long-press unlock), Drawer Quick Search & Sort (A-Z / Top), and Drawer Grid Size picker (7x3 / 6x3 / 5x2)."
+  "notes": "Deep Map, Match & Radar upgrade: fixed stuck radar/bump banner on turn-off, smooth OSM way-to-way matching transitions, fixed reverse dead-reckoning direction, thread-safe Egypt-wide road chaining & Arabic-normalized blue highlight bridging, and smart close parallel-road false-alarm filter."
 }
