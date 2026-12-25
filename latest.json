@@ -1,13 +1,13 @@
 {
-  "versionCode": 160,
-  "versionName": "6.59",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/8936a4a/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/8936a4a/road-home-lite.apk",
+  "versionCode": 161,
+  "versionName": "6.60",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/27271ea/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/27271ea/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Fixed road matching on v2 map tiles (farVisible + 140m fallback), shared label deduplication, and moved Quick Actions button clear of zoom controls."
+  "notes": "Resolved street names from v2 map tiles (restores top street pill) and extended the blue matched-road highlight along the street."
 }
