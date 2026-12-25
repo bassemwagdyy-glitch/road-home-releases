@@ -1,13 +1,13 @@
 {
-  "versionCode": 155,
-  "versionName": "6.54",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/877b0fa/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/877b0fa/road-home-lite.apk",
+  "versionCode": 156,
+  "versionName": "6.55",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/db1c09b/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/db1c09b/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "24h daily Coptic Bible verse (online full Arabic Bible + 40 offline verses) and Parking spot fixes (manual protection, GPS fallback, HTTPS map fallback, Clear button)."
+  "notes": "Fixed Home button not closing the App Drawer."
 }
