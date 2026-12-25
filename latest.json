@@ -1,13 +1,13 @@
 {
-  "versionCode": 157,
-  "versionName": "6.56",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/342ac9f/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/342ac9f/road-home-lite.apk",
+  "versionCode": 158,
+  "versionName": "6.57",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/392e2c4/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/392e2c4/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Automatic Trip Summary card, floating Quick Actions button on map (Report/Park/Mute/Center), and Night Driving Dim (Auto/On/Off)."
+  "notes": "0-100 km/h GPS acceleration timer (with best time) and customizable 5-slot bottom dock shortcuts."
 }
