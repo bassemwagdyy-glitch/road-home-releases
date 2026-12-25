@@ -1,13 +1,13 @@
 {
-  "versionCode": 172,
-  "versionName": "6.71",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/bbaa777/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/bbaa777/road-home-lite.apk",
+  "versionCode": 173,
+  "versionName": "6.72",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/28f41f0/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/28f41f0/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "10 brand-new unique dashboard themes (39 total): Matte Titanium, Saddle Leather, Ice Blue GT, Pilot Cockpit, Obsidian Ruby, Matcha Zen, Copper Chrono, Nordic Linen, Signal Matrix, and Sahara Dune."
+  "notes": "7 launcher upgrades: Smart top status bar, Welcome screen on start, Recent 4 apps strip, Split Screen shortcut, Touch Lock (long-press unlock), Drawer Quick Search & Sort (A-Z / Top), and Drawer Grid Size picker (7x3 / 6x3 / 5x2)."
 }
