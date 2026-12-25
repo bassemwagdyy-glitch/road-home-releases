@@ -1,13 +1,13 @@
 {
-  "versionCode": 169,
-  "versionName": "6.68",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/47fc430/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/47fc430/road-home-lite.apk",
+  "versionCode": 170,
+  "versionName": "6.69",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/9778b3a/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/9778b3a/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Auto-open Ambient HUD after 10 seconds at 100+ km/h (with 60s dismiss cooldown and Settings -> Map toggle)."
+  "notes": "Continuous blue match line (bridges unnamed OSM gaps), compact fullscreen button, short camera caption, and interactive music player in Avengers/Doomsday theme and Ambient HUD."
 }
