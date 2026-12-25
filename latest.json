@@ -1,13 +1,13 @@
 {
-  "versionCode": 161,
-  "versionName": "6.60",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/27271ea/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/27271ea/road-home-lite.apk",
+  "versionCode": 162,
+  "versionName": "6.61",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/e7a211d/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/e7a211d/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Resolved street names from v2 map tiles (restores top street pill) and extended the blue matched-road highlight along the street."
+  "notes": "Fixed Quick Actions expanded menu to display as a clean single-line horizontal pill strip."
 }
