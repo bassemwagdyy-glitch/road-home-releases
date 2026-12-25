@@ -1,13 +1,13 @@
 {
-  "versionCode": 171,
-  "versionName": "6.70",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/19e954a/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/19e954a/road-home-lite.apk",
+  "versionCode": 172,
+  "versionName": "6.71",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/bbaa777/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/bbaa777/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Added TurboSound volume control (50%, 100%, 150%, 200%) in Settings -> Car."
+  "notes": "10 brand-new unique dashboard themes (39 total): Matte Titanium, Saddle Leather, Ice Blue GT, Pilot Cockpit, Obsidian Ruby, Matcha Zen, Copper Chrono, Nordic Linen, Signal Matrix, and Sahara Dune."
 }
