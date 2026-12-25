@@ -1,8 +1,8 @@
 {
   "versionCode": 155,
   "versionName": "6.54",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/road-home-latest.apk",
-  "liteApkUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@877b0fa/road-home-lite.apk",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/877b0fa/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/877b0fa/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
