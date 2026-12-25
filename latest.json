@@ -1,13 +1,13 @@
 {
-  "versionCode": 152,
-  "versionName": "6.51",
+  "versionCode": 153,
+  "versionName": "6.52",
   "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/road-home-latest.apk",
-  "liteApkUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@7d4f7f4/road-home-lite.apk",
+  "liteApkUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@ad40f8a/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Always-fresh update check (never stale cache), Galaxy English name, and loaded theme count label."
+  "notes": "15 rotating Bible verses in Coptic Classic theme, no-cache update headers, Galaxy English name, and loaded theme count label."
 }
