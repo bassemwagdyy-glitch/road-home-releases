@@ -1,13 +1,13 @@
 {
-  "versionCode": 183,
-  "versionName": "6.82",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/86ac7f3/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/86ac7f3/road-home-lite.apk",
+  "versionCode": 184,
+  "versionName": "6.83",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/252a6c1/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/252a6c1/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Unified sleek dark glass prompt & loading card across ALL three update types: App OTA, Maps, and Cameras/Bumps Data sync."
+  "notes": "Fixed all overlay collisions across the 10 calm themes, F1 Carbon track label overlap with +, sage_frame zoom buttons, and smart top status bar overlap with Finding your place / road pill."
 }
