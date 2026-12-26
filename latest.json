@@ -1,13 +1,13 @@
 {
-  "versionCode": 185,
-  "versionName": "6.84",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/0b8673b/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/0b8673b/road-home-lite.apk",
+  "versionCode": 186,
+  "versionName": "6.85",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/6956a9b/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/6956a9b/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Fixed stationary GPS speed spikes (2-18 km/h while parked) via deadzone, speedAccuracy guard, displacement fallback guard, and 2-fix launch gate. Also cleared top-right pills (full_hud, orbit_float, top_wing_hud, floating_wings) from the + Quick Actions button."
+  "notes": "VSync-locked smooth map & arrow glide (replaces 33ms Handler judder), gentle GPS coasting & damping to kill 1Hz rubber-band snap-back, smoother arrow rotation, and reduced per-frame RectF GC churn."
 }
