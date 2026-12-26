@@ -1,13 +1,13 @@
 {
-  "versionCode": 184,
-  "versionName": "6.83",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/252a6c1/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/252a6c1/road-home-lite.apk",
+  "versionCode": 185,
+  "versionName": "6.84",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/0b8673b/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/0b8673b/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Fixed all overlay collisions across the 10 calm themes, F1 Carbon track label overlap with +, sage_frame zoom buttons, and smart top status bar overlap with Finding your place / road pill."
+  "notes": "Fixed stationary GPS speed spikes (2-18 km/h while parked) via deadzone, speedAccuracy guard, displacement fallback guard, and 2-fix launch gate. Also cleared top-right pills (full_hud, orbit_float, top_wing_hud, floating_wings) from the + Quick Actions button."
 }
