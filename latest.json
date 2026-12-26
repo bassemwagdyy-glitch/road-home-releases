@@ -1,13 +1,13 @@
 {
-  "versionCode": 182,
-  "versionName": "6.81",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/f27d632/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/f27d632/road-home-lite.apk",
+  "versionCode": 183,
+  "versionName": "6.82",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/86ac7f3/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/86ac7f3/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Full ELM327 Bluetooth OBD2 support: dedicated Settings OBD2 tab, fullscreen live cockpit screen (RPM, ECU speed, coolant temp, battery voltage, throttle, fuel, engine load), Check Engine DTC reader/clear, optional live map strip, Demo simulator mode, and automatic overheat/low-battery warnings."
+  "notes": "Unified sleek dark glass prompt & loading card across ALL three update types: App OTA, Maps, and Cameras/Bumps Data sync."
 }
