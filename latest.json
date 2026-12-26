@@ -1,13 +1,13 @@
 {
-  "versionCode": 177,
-  "versionName": "6.76",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/3cad9fa/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/3cad9fa/road-home-lite.apk",
+  "versionCode": 178,
+  "versionName": "6.77",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/d0d5913/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/d0d5913/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Sleek new dark glass update loading card (replaces legacy ProgressDialog) with glowing badge, large live percentage, gradient cyan-teal progress bar, MB readout, and live download speed for both app and map updates."
+  "notes": "Test update to preview the new sleek dark glass OTA loading card."
 }
