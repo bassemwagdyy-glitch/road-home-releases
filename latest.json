@@ -1,13 +1,13 @@
 {
-  "versionCode": 187,
-  "versionName": "6.86",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/1eee69b/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/1eee69b/road-home-lite.apk",
+  "versionCode": 188,
+  "versionName": "6.87",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/32560b0/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/32560b0/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Locked GPS bearing while parked (prevents tilted arrow drift), trimmed collectFar tile margin from 9 tiles down to 1-4 visible tiles, raised collect threshold 18m->45m, disabled AA/ROUND caps while moving for major GPU speedup, and cached camera vote status for 5s."
+  "notes": "Capped HMM candidates to top 8 closest roads (MAX_CANDIDATES=8) and optimized roadsNear() with hoisted bounds, unboxed index checks, and MAX_ROADS=48."
 }
