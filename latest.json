@@ -1,13 +1,13 @@
 {
-  "versionCode": 176,
-  "versionName": "6.75",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/72cffd2/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/72cffd2/road-home-lite.apk",
+  "versionCode": 177,
+  "versionName": "6.76",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/3cad9fa/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/3cad9fa/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Replaced the 10 v6.71 themes with 10 brand-new calm, distinct, zero-overlap layouts (Horizon Bar, Calm Split, CarPlay Rail, Bottom Focus, Nordic Soft, Glass Card, Focus Circle, Sage Frame, Cinema Wide, Soft Dusk) with safe margins for the status bar and + button, plus clearer Ahly & Zamalek wallpaper tints."
+  "notes": "Sleek new dark glass update loading card (replaces legacy ProgressDialog) with glowing badge, large live percentage, gradient cyan-teal progress bar, MB readout, and live download speed for both app and map updates."
 }
