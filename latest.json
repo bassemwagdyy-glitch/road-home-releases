@@ -1,13 +1,13 @@
 {
-  "versionCode": 180,
-  "versionName": "6.79",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/05b9a25/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/05b9a25/road-home-lite.apk",
+  "versionCode": 181,
+  "versionName": "6.80",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/7f14bba/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/7f14bba/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Matching sleek dark glass update confirmation prompt card (for both app & map updates) with glowing badge and gradient Update Now button."
+  "notes": "Test update to preview both the sleek dark glass confirmation prompt and the glass download progress card."
 }
