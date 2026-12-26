@@ -1,13 +1,13 @@
 {
-  "versionCode": 188,
-  "versionName": "6.87",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/32560b0/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/32560b0/road-home-lite.apk",
+  "versionCode": 189,
+  "versionName": "6.88",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/00c73ea/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/00c73ea/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Capped HMM candidates to top 8 closest roads (MAX_CANDIDATES=8) and optimized roadsNear() with hoisted bounds, unboxed index checks, and MAX_ROADS=48."
+  "notes": "Raised HMM candidate cap to 20 roads (MAX_CANDIDATES=20) and excluded opposite-direction & perpendicular streets while cruising (speed >= 8 km/h) with safe fallback for reverse-digitized two-way streets."
 }
