@@ -1,13 +1,13 @@
 {
-  "versionCode": 190,
-  "versionName": "6.89",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/0fa3b4e/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/0fa3b4e/road-home-lite.apk",
+  "versionCode": 191,
+  "versionName": "6.90",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/da89b82/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/da89b82/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Bumps now only check and draw on your matched road: drawBumpMarks reduced from 2500m per-frame scan to 450m / 18m lateral / max 12 with 1s cache; alert scan tightened to 300m / 16m lateral."
+  "notes": "Added built-in PerfLog driving stutter profiler (measures FPS, frame gaps, draw/map/roads/labels/overlay ms, GPS intervals & jumps, HMM time, and worst spikes) with Download/roadhome_perf.txt export & viewer in Settings -> App & System."
 }
