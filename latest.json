@@ -1,13 +1,13 @@
 {
-  "versionCode": 181,
-  "versionName": "6.80",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/7f14bba/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/7f14bba/road-home-lite.apk",
+  "versionCode": 182,
+  "versionName": "6.81",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/f27d632/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/f27d632/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Test update to preview both the sleek dark glass confirmation prompt and the glass download progress card."
+  "notes": "Full ELM327 Bluetooth OBD2 support: dedicated Settings OBD2 tab, fullscreen live cockpit screen (RPM, ECU speed, coolant temp, battery voltage, throttle, fuel, engine load), Check Engine DTC reader/clear, optional live map strip, Demo simulator mode, and automatic overheat/low-battery warnings."
 }
