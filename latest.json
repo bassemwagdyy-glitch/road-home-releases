@@ -1,13 +1,13 @@
 {
-  "versionCode": 179,
-  "versionName": "6.78",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/650b49f/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/650b49f/road-home-lite.apk",
+  "versionCode": 180,
+  "versionName": "6.79",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/05b9a25/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/05b9a25/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Split Settings 'Car & System' into two separate sidebar tabs: Car (0-100 timer, Eco score, Traffic wait, Turbo sound & volume, Find my car, Odometer & Maintenance) and App & System (Update check, Backup/Restore, Default launcher, Android Settings, About & Diagnostics)."
+  "notes": "Matching sleek dark glass update confirmation prompt card (for both app & map updates) with glowing badge and gradient Update Now button."
 }
