@@ -1,13 +1,13 @@
 {
-  "versionCode": 192,
-  "versionName": "6.91",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/89dc2b5/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/89dc2b5/road-home-lite.apk",
+  "versionCode": 193,
+  "versionName": "6.92",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/7d29a97/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/7d29a97/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Velocity-locked continuous map glide (eliminates 1Hz sawtooth pause/snap-back seen in driving video), replaced slow per-frame clipPath with hardware clipRect + cached rounded panel wallpaper, and limited radar chips to <=3km / nearest 2 below street pill."
+  "notes": "About screen now reads the real app version, cleaned up UI copy in Arabic and English, and removed per-frame RectF and MapLayer allocations from theme rendering."
 }
