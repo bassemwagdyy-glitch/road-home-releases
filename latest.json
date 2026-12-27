@@ -1,13 +1,13 @@
 {
-  "versionCode": 197,
-  "versionName": "6.96",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/9ee188f/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/9ee188f/road-home-lite.apk",
+  "versionCode": 198,
+  "versionName": "6.97",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/60e8b29/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/60e8b29/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Sealed road bends with ROUND caps and anti-aliasing, projected street name angles into 3D perspective, cleared labels from map corner buttons, aligned car arrow with matched road, trimmed blue highlight behind the car, themed Wait pill for light/dark mode, and set residential street default speed limit to 40."
+  "notes": "Clipped road segments to the safe 3D camera near plane in emitSegs so long main roads (cls 1-4) always draw with ROUND caps and do not disappear in 3D view."
 }
