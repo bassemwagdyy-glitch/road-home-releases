@@ -1,13 +1,13 @@
 {
-  "versionCode": 195,
-  "versionName": "6.94",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/0cf18b9/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/0cf18b9/road-home-lite.apk",
+  "versionCode": 196,
+  "versionName": "6.95",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/577feeb/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/577feeb/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Fixed 3D map cutting off halfway up the screen (-10.5f camera depth, 32-41 deg tilt, forward culling), blocked Wi-Fi/cell network location from pulling the car arrow off the real GPS road, and removed duplicate radar distance pills."
+  "notes": "Fixed streets and road fills disappearing under FAR_CAP, fixed inverted road widths when zoomed in, eliminated 60fps farSnap string churn in road highlight, added onDraw crash guard and crash.log viewer."
 }
