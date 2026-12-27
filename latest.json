@@ -1,13 +1,13 @@
 {
-  "versionCode": 196,
-  "versionName": "6.95",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/577feeb/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/577feeb/road-home-lite.apk",
+  "versionCode": 197,
+  "versionName": "6.96",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/9ee188f/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/9ee188f/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Fixed streets and road fills disappearing under FAR_CAP, fixed inverted road widths when zoomed in, eliminated 60fps farSnap string churn in road highlight, added onDraw crash guard and crash.log viewer."
+  "notes": "Sealed road bends with ROUND caps and anti-aliasing, projected street name angles into 3D perspective, cleared labels from map corner buttons, aligned car arrow with matched road, trimmed blue highlight behind the car, themed Wait pill for light/dark mode, and set residential street default speed limit to 40."
 }
