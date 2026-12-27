@@ -1,13 +1,13 @@
 {
-  "versionCode": 194,
-  "versionName": "6.93",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/f6127b1/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/f6127b1/road-home-lite.apk",
+  "versionCode": 195,
+  "versionName": "6.94",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/0cf18b9/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/0cf18b9/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Faster GPS lock (500ms + passive provider + 6s watchdog), removed 80+ horizon camera spam, moved SpeedLog and Odo disk writes off the UI thread, flat 2D labels outside 3D warp, and cleared top status bar from compass."
+  "notes": "Fixed 3D map cutting off halfway up the screen (-10.5f camera depth, 32-41 deg tilt, forward culling), blocked Wi-Fi/cell network location from pulling the car arrow off the real GPS road, and removed duplicate radar distance pills."
 }
