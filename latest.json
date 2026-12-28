@@ -1,13 +1,13 @@
 {
-  "versionCode": 199,
-  "versionName": "6.98",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/fd6b9ff/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/fd6b9ff/road-home-lite.apk",
+  "versionCode": 200,
+  "versionName": "6.99",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/8bb1a30/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/8bb1a30/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Projected 3D roads in Java onto a 2D GPU canvas with opaque ROUND caps, indexed streets/parks/water into spatial grids, moved HMM matching off the UI thread, removed 1Hz position lag and per-frame shader allocations, and updated Day/Night map colors, road widths, navigation puck, and POI pins."
+  "notes": "Raised daylight and night contrast for land, parks, buildings, and road casings, and widened cls 3-5 streets with a 0.80 zoom floor so side streets remain clear under direct sunlight."
 }
