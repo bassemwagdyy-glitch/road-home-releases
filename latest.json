@@ -1,13 +1,13 @@
 {
-  "versionCode": 202,
-  "versionName": "7.01",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/f9b5039/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/f9b5039/road-home-lite.apk",
+  "versionCode": 203,
+  "versionName": "7.02",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/c0411d9/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/c0411d9/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Fixed full-road map-match chaining across intersections and interior OSM nodes, replaced dead music text with working play/prev/next controls across styled themes, removed extra arrow rotation lag and UI-thread 1 Hz hitches, and updated bundled radars (703) and speed bumps (6095)."
+  "notes": "Extended highway blue highlight to the top horizon with 6.5 km per-side chaining, fixed Bluetooth/AVRCP music priority over paused local tracks, eliminated 3D Skia CPU path stalls and dense residential clutter at highway speed, moved bump/POI scans off onDraw, and cleared the compass below the + button."
 }
