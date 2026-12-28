@@ -1,13 +1,13 @@
 {
-  "versionCode": 204,
-  "versionName": "7.03",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/04dd9eb/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/04dd9eb/road-home-lite.apk",
+  "versionCode": 205,
+  "versionName": "7.04",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/7e5eb5b/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/7e5eb5b/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Stopped blue road highlight from looping around U-turns onto parallel opposite carriageways by trimming U-shaped chains at the turn apex, walking forward from the car's nearest segment, and removing disconnected same-name far-road highlighting."
+  "notes": "Added direct Bluetooth and media notification title reader, expanded TS10/AVRCP Bluetooth metadata broadcast support, and added a one-tap Notification Access toggle in Settings -> App to display live Bluetooth track names."
 }
