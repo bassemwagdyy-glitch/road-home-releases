@@ -1,13 +1,13 @@
 {
-  "versionCode": 200,
-  "versionName": "6.99",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/8bb1a30/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/8bb1a30/road-home-lite.apk",
+  "versionCode": 201,
+  "versionName": "7.00",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/09bb08b/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/09bb08b/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Raised daylight and night contrast for land, parks, buildings, and road casings, and widened cls 3-5 streets with a 0.80 zoom floor so side streets remain clear under direct sunlight."
+  "notes": "Fixed map match and blue road highlight: removed 250m segment cutoff, clipped highlight parametrically to -20m..+750m ahead, added spatial-grid chaining across unnamed highway splits and bridges with tangent alignment, raised roadsNear cap to 96, and stopped dropping reverse-digitized two-way roads."
 }
