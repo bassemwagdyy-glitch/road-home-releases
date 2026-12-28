@@ -1,13 +1,13 @@
 {
-  "versionCode": 203,
-  "versionName": "7.02",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/c0411d9/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/c0411d9/road-home-lite.apk",
+  "versionCode": 204,
+  "versionName": "7.03",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/04dd9eb/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/04dd9eb/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Extended highway blue highlight to the top horizon with 6.5 km per-side chaining, fixed Bluetooth/AVRCP music priority over paused local tracks, eliminated 3D Skia CPU path stalls and dense residential clutter at highway speed, moved bump/POI scans off onDraw, and cleared the compass below the + button."
+  "notes": "Stopped blue road highlight from looping around U-turns onto parallel opposite carriageways by trimming U-shaped chains at the turn apex, walking forward from the car's nearest segment, and removing disconnected same-name far-road highlighting."
 }
