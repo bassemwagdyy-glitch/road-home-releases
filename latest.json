@@ -1,13 +1,13 @@
 {
-  "versionCode": 213,
-  "versionName": "7.13",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/9091251/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/9091251/road-home-lite.apk",
+  "versionCode": 214,
+  "versionName": "7.14",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/6aea85b/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/6aea85b/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Fixed left-edge swipe and volume controls to adjust general media volume (STREAM_MUSIC) with the system volume bar instead of Ring; fixed the car icon snapping back to map center when panning away; removed the duplicate bottom street-name pill on styled themes."
+  "notes": "Disabled the ahead-on-road vertical strip so the map zoom buttons stay completely unobstructed."
 }
