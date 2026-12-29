@@ -1,13 +1,13 @@
 {
-  "versionCode": 205,
-  "versionName": "7.04",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/7e5eb5b/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/7e5eb5b/road-home-lite.apk",
+  "versionCode": 206,
+  "versionName": "7.05",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/7717a18/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/7717a18/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Added direct Bluetooth and media notification title reader, expanded TS10/AVRCP Bluetooth metadata broadcast support, and added a one-tap Notification Access toggle in Settings -> App to display live Bluetooth track names."
+  "notes": "Removed the Adhan audio player and its 1.4 MB MP3 files. Replaced it with automatic media mute/pause during prayer times (works for Android Auto, Bluetooth, Spotify, YouTube, and local music, even in the background) and automatic resume after 2/3/4/5 minutes, with an ON/OFF switch and 10s test button in Settings."
 }
