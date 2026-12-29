@@ -1,13 +1,13 @@
 {
-  "versionCode": 208,
-  "versionName": "7.07",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/e621f8b/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/e621f8b/road-home-lite.apk",
+  "versionCode": 209,
+  "versionName": "7.08",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/dd699f1/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/dd699f1/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Show Android Auto instead of Bluetooth audio when ZLINK is playing, and open ZLINK directly when tapping the music card body (the dock Music icon still opens local songs)."
+  "notes": "Fixed cold-start and wake-up launcher freezes by removing synchronous app-list scanning, moving MediaWatcher/DriveService/status-bar IPCs and wallpaper decoding off the UI thread, and cutting ~63 MB of startup map GC garbage."
 }
