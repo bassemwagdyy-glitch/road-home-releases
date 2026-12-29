@@ -1,13 +1,13 @@
 {
-  "versionCode": 212,
-  "versionName": "7.12",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/dac5f3d/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/dac5f3d/road-home-lite.apk",
+  "versionCode": 213,
+  "versionName": "7.13",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/9091251/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/9091251/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Left-edge swipe now adjusts master head-unit volume (showing the native volume bar); added a dedicated Media Vol button in Quick Actions and separated Master Volume, Media Volume, and Brightness inside Vol / Bright."
+  "notes": "Fixed left-edge swipe and volume controls to adjust general media volume (STREAM_MUSIC) with the system volume bar instead of Ring; fixed the car icon snapping back to map center when panning away; removed the duplicate bottom street-name pill on styled themes."
 }
