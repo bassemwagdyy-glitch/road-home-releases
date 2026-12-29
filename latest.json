@@ -1,13 +1,13 @@
 {
-  "versionCode": 215,
-  "versionName": "7.15",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/67f503f/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/67f503f/road-home-lite.apk",
+  "versionCode": 216,
+  "versionName": "7.16",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/0c55935/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/0c55935/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "HUD now pulls live Spotify / media album art automatically as a soft-blurred full-screen background with a cover thumbnail and Spotify playback controls, plus a 9-wallpaper HUD picker (Midnight Highway, Northern Aurora, Carbon GT, Night Rain, Starry Desert, Cosmic, Night Track, Pyramids, Live Sky). Also disabled the ahead-on-road strip."
+  "notes": "Redesigned HUD player card with larger album art, live progress bar, custom vector Play/Pause/Prev/Next buttons (no emojis), lighter recognizable background blur, and ahead-only bump count. Replaced the overlapping Quick Actions bar with a clean 3x5 Control Center grid dialog."
 }
