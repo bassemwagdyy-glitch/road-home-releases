@@ -1,13 +1,13 @@
 {
-  "versionCode": 207,
-  "versionName": "7.06",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/565b702/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/565b702/road-home-lite.apk",
+  "versionCode": 208,
+  "versionName": "7.07",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/e621f8b/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/e621f8b/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Scoped Adhan audio playback strictly to the Islamic Noor theme (with its voice picker shown only while Islamic Noor is active), while all other themes use silent Adhan auto-mute/resume for Bluetooth, Android Auto, and music."
+  "notes": "Show Android Auto instead of Bluetooth audio when ZLINK is playing, and open ZLINK directly when tapping the music card body (the dock Music icon still opens local songs)."
 }
