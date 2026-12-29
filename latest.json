@@ -1,13 +1,13 @@
 {
-  "versionCode": 209,
-  "versionName": "7.08",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/dd699f1/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/dd699f1/road-home-lite.apk",
+  "versionCode": 210,
+  "versionName": "7.10",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/66c8aae/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/66c8aae/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Fixed cold-start and wake-up launcher freezes by removing synchronous app-list scanning, moving MediaWatcher/DriveService/status-bar IPCs and wallpaper decoding off the UI thread, and cutting ~63 MB of startup map GC garbage."
+  "notes": "Added 9 features: Google Maps/Waze turn card, auto-start app & auto-play on wake, speed-dependent volume, edge-swipe volume & real system brightness, built-in live weather with fog warning, car brand emblems & 1-tap theme accent colors, GPS trip route history replay, speed dial & voice assistant, and Android system widgets panel."
 }
