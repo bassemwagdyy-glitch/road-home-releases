@@ -1,13 +1,13 @@
 {
-  "versionCode": 214,
-  "versionName": "7.14",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/6aea85b/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/6aea85b/road-home-lite.apk",
+  "versionCode": 215,
+  "versionName": "7.15",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/67f503f/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/67f503f/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Disabled the ahead-on-road vertical strip so the map zoom buttons stay completely unobstructed."
+  "notes": "HUD now pulls live Spotify / media album art automatically as a soft-blurred full-screen background with a cover thumbnail and Spotify playback controls, plus a 9-wallpaper HUD picker (Midnight Highway, Northern Aurora, Carbon GT, Night Rain, Starry Desert, Cosmic, Night Track, Pyramids, Live Sky). Also disabled the ahead-on-road strip."
 }
