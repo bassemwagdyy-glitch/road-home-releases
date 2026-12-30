@@ -1,13 +1,13 @@
 {
-  "versionCode": 217,
-  "versionName": "7.17",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/9c91e32/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/9c91e32/road-home-lite.apk",
+  "versionCode": 218,
+  "versionName": "7.18",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/7c9bf95/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/7c9bf95/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Added the Night Horizon (night_horizon) theme: left-side clock and 270-degree arc speedometer with cached perspective-road horizon graphic, 700x420 live map window clearing the top-right status bar and + button, wide music card with live album art and LTR transport controls, and a 5-slot labeled dock."
+  "notes": "Added 21 new themes (61 total): Night Drive 3D cockpit with Comfort/Sport toggle, Apex GT Night (fixed gt_analog palette), 10 Mitsubishi Lancer themes with photorealistic 1024x600 backdrops, and 9 new head-unit layouts (Horizon Glow, Neon Pillars, Curve Arc, CarPlay 3-Column, Sport Tach, Frosted Sunset, 3-color Stage Spotlight, Highway Grid, Slate Modular)."
 }
