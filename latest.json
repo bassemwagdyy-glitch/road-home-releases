@@ -1,13 +1,13 @@
 {
-  "versionCode": 216,
-  "versionName": "7.16",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/0c55935/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/0c55935/road-home-lite.apk",
+  "versionCode": 217,
+  "versionName": "7.17",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/9c91e32/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/9c91e32/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Redesigned HUD player card with larger album art, live progress bar, custom vector Play/Pause/Prev/Next buttons (no emojis), lighter recognizable background blur, and ahead-only bump count. Replaced the overlapping Quick Actions bar with a clean 3x5 Control Center grid dialog."
+  "notes": "Added the Night Horizon (night_horizon) theme: left-side clock and 270-degree arc speedometer with cached perspective-road horizon graphic, 700x420 live map window clearing the top-right status bar and + button, wide music card with live album art and LTR transport controls, and a 5-slot labeled dock."
 }
