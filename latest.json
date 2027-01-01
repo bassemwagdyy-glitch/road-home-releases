@@ -1,13 +1,13 @@
 {
-  "versionCode": 219,
-  "versionName": "7.19",
-  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/c8222df/road-home-latest.apk",
-  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/c8222df/road-home-lite.apk",
+  "versionCode": 220,
+  "versionName": "7.20",
+  "apkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/fa5fa55/road-home-latest.apk",
+  "liteApkUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/fa5fa55/road-home-lite.apk",
   "maps": {
     "farVersion": 2,
     "nearVersion": 2,
     "farUrl": "https://raw.githubusercontent.com/bassemwagdyy-glitch/road-home-releases/main/maps/map_far.bin",
     "nearUrl": "https://cdn.jsdelivr.net/gh/bassemwagdyy-glitch/road-home-releases@735218c/maps/map_near.bin"
   },
-  "notes": "Fixed Night Drive (night_drive) motion and interactivity: smooth 30fps curving 3D road, moving lane dashes and street lamps, tap left/right of the car to steer lanes with body lean, tap center to flash headlights, and tap the speedometer when parked for Demo Cruise (real GPS speed takes over automatically when moving). Added a top HUD alert and notification banner showing live radar/bump warnings, turn-by-turn navigation, and incoming phone/app notifications."
+  "notes": "Full layout audit across all 22 new themes (RTL & LTR): fixed Slate Modular map/music corner overlap, moved Apex GT Night right panel below the + button, clamped road name pills on narrow maps so they never overlap the compass button, centered tall rich music cards vertically, and synced theme date formatting with runtime Arabic/English language switches."
 }
